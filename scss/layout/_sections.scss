@@ -1,0 +1,32 @@
+@use '../abstracts' as *;
+
+// Section owners should implement their own component styles in dedicated
+// partials and add @forward entries to this file or the relevant index file.
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: $space-5;
+  margin-bottom: $space-7;
+
+  &__title {
+    flex: 0 0 auto;
+    padding: 4px 8px;
+    border-radius: 8px;
+    background: $color-accent;
+  }
+
+  &__description {
+    max-width: 55ch;
+  }
+}
+
+@include respond-to($breakpoint-mobile) {
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .section {
+    padding-block: $space-7;
+  }
+}
