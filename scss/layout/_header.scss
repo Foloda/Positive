@@ -1,4 +1,4 @@
-@use '../abstracts' as *;
+@use "../abstracts" as *;
 
 .site-header {
   padding-block: $space-5;
@@ -15,7 +15,16 @@
     font-weight: 700;
   }
 }
-
+.site-header__logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: $space-3;
+  img {
+    width: 38px;
+    height: 38px;
+  }
+}
 .site-nav {
   &__list {
     display: flex;

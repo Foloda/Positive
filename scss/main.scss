@@ -1,4 +1,8 @@
-@use 'abstracts' as *;
-@use 'base';
-@use 'components';
-@use 'layout';
+@use "abstracts" as *;
+@use "base";
+@use "components";
+@use "layout";
+
+.container {
+  padding: 0 $space-10;
+}
