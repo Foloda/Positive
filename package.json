@@ -9,7 +9,7 @@
     "build": "sass --style=compressed scss/main.scss:css/main.css && vite build"
   },
   "devDependencies": {
-    "sass": "^1.83.0",
+    "sass": "^1.108.2",
     "vite": "^6.0.0"
   }
 }

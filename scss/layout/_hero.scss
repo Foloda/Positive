@@ -1,4 +1,4 @@
-@use '../abstracts' as *;
+@use "../abstracts" as *;
 
 .hero {
   padding-block: $space-8;
@@ -26,6 +26,19 @@
 
   &__media img {
     width: 100%;
+    height: auto;
+  }
+}
+
+.client-logos {
+  padding: $space-7 * 2;
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    gap: auto;
+  }
+  &__img {
+    width: $space-6 * 4;
     height: auto;
   }
 }

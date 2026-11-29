@@ -5,10 +5,10 @@ $color-accent: #b9ff66;
 $color-muted: #f3f3f3;
 $color-border: #191a23;
 
-$font-body: Arial, sans-serif; // Replace with the exact supplied Figma font.
+$font-body: "Space Grotesk"; // Replace with the exact supplied Figma font.
 $font-heading: $font-body;
 
-$container-width: 1240px;
+$container-width: 1440px;
 $container-gutter: 24px;
 
 $space-1: 4px;
@@ -19,10 +19,10 @@ $space-5: 24px;
 $space-6: 32px;
 $space-7: 48px;
 $space-8: 64px;
-$space-9: 80px;
+$space-9: 93px;
 
-$radius-card: 24px;
 $radius-pill: 999px;
+$radius-title: 7px;
 $radius-btn: 14px;
 $radius-card: 45px;
 

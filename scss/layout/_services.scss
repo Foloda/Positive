@@ -1,0 +1,52 @@
+@use "../abstracts" as *;
+
+.service {
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $space-6;
+  }
+}
+.service-card {
+  width: 600px;
+  border: 1px solid $color-border;
+  box-shadow: 0 5px 0 $color-ink;
+  border-radius: $radius-card;
+  display: flex;
+  justify-content: space-between;
+  gap: auto;
+  padding: $space-7;
+}
+.card {
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: $space-9;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+  }
+}
+
+.service-title {
+  &__title {
+    border-radius: $radius-title;
+    padding: 0 7px;
+    font-size: 30px;
+  }
+}
+
+.service-card {
+  &__white {
+    background-color: $color-muted;
+  }
+}
+.service-card {
+  &__green {
+    background-color: $color-accent;
+  }
+}
