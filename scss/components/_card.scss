@@ -1,13 +1,13 @@
 @use "../abstracts" as *;
 
 .service-card {
-  width: 600px;
+  width: 100%;
   border: 1px solid $color-border;
   box-shadow: 0 5px 0 $color-ink;
   border-radius: $radius-card;
   display: flex;
   justify-content: space-between;
-  gap: auto;
+
   padding: $space-7;
 }
 .card {
@@ -24,22 +24,34 @@
     font-size: 20px;
   }
 }
+.service-card {
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}
 
+.service {
+  &__img {
+    display: flex;
+    align-items: center;
+  }
+}
 .service-title {
   &__title {
     border-radius: $radius-title;
     padding: 0 7px;
     font-size: 30px;
-  }
-}
-
-.service-card {
-  &__white {
-    background-color: $color-muted;
-  }
-}
-.service-card {
-  &__green {
     background-color: $color-accent;
   }
+}
+.white {
+  background-color: $color-muted;
+}
+.green {
+  background-color: $color-accent;
+}
+.black {
+  background-color: $color-ink;
 }

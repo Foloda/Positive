@@ -19,6 +19,13 @@
     max-width: 55ch;
   }
 }
+.service {
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
 
 @include respond-to($breakpoint-mobile) {
   .section-heading {
@@ -28,12 +35,5 @@
 
   .section {
     padding-block: $space-7;
-  }
-}
-.service {
-  &__grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: $space-6;
   }
 }
