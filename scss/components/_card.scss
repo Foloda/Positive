@@ -1,12 +1,5 @@
 @use "../abstracts" as *;
 
-.service {
-  &__grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: $space-6;
-  }
-}
 .service-card {
   width: 600px;
   border: 1px solid $color-border;

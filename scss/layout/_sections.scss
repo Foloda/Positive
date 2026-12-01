@@ -1,4 +1,4 @@
-@use '../abstracts' as *;
+@use "../abstracts" as *;
 
 // Section owners should implement their own component styles in dedicated
 // partials and add @forward entries to this file or the relevant index file.
@@ -28,5 +28,12 @@
 
   .section {
     padding-block: $space-7;
+  }
+}
+.service {
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $space-6;
   }
 }
