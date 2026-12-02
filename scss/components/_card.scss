@@ -10,7 +10,7 @@
 
   padding: $space-7;
 }
-.card {
+.service-card {
   &__left {
     display: flex;
     flex-direction: column;
@@ -23,27 +23,18 @@
     gap: 15px;
     font-size: 20px;
   }
-}
-.service-card {
-  &__link {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-}
-
-.service {
   &__img {
     display: flex;
     align-items: center;
   }
 }
+
 .service-title {
   &__title {
     border-radius: $radius-title;
     padding: 0 7px;
     font-size: 30px;
-    background-color: $color-accent;
+    width: fit-content;
   }
 }
 .white {
@@ -54,4 +45,15 @@
 }
 .black {
   background-color: $color-ink;
+}
+
+.service-card.black .service-card__link {
+  color: $color-paper;
+}
+.cta-banner {
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: $space-9;
+  }
 }

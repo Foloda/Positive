@@ -26,6 +26,14 @@
     gap: 40px;
   }
 }
+.cta-banner {
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: $radius-card;
+    background-color: $color-muted;
+  }
+}
 
 @include respond-to($breakpoint-mobile) {
   .section-heading {

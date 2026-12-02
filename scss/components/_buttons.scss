@@ -20,16 +20,12 @@
   &--primary {
     color: $color-paper;
     background: $color-ink;
+    width: fit-content;
   }
 
   &--outline {
     color: $color-ink;
     background: transparent;
+    width: fit-content;
   }
-}
-.learn-more-btn {
-  width: 41px;
-  height: 41px;
-  border-radius: 50%;
-  background-color: $color-ink;
 }

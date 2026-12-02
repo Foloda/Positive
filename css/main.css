@@ -93,17 +93,12 @@ p {
 .button--primary {
   color: #ffffff;
   background: #191a23;
+  width: fit-content;
 }
 .button--outline {
   color: #191a23;
   background: transparent;
-}
-
-.learn-more-btn {
-  width: 41px;
-  height: 41px;
-  border-radius: 50%;
-  background-color: #191a23;
+  width: fit-content;
 }
 
 .service-card {
@@ -116,25 +111,18 @@ p {
   padding: 48px;
 }
 
-.card__left {
+.service-card__left {
   display: flex;
   flex-direction: column;
   gap: 93px;
 }
-.card__link {
+.service-card__link {
   display: inline-flex;
   align-items: center;
   gap: 15px;
   font-size: 20px;
 }
-
-.service-card__link {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.service__img {
+.service-card__img {
   display: flex;
   align-items: center;
 }
@@ -143,7 +131,7 @@ p {
   border-radius: 7px;
   padding: 0 7px;
   font-size: 30px;
-  background-color: #b9ff66;
+  width: fit-content;
 }
 
 .white {
@@ -156,6 +144,16 @@ p {
 
 .black {
   background-color: #191a23;
+}
+
+.service-card.black .service-card__link {
+  color: #ffffff;
+}
+
+.cta-banner__left {
+  display: flex;
+  flex-direction: column;
+  gap: 93px;
 }
 
 .site-header {
@@ -265,6 +263,13 @@ p {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 40px;
+}
+
+.cta-banner__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 45px;
+  background-color: #f3f3f3;
 }
 
 @media (max-width: 600px) {
