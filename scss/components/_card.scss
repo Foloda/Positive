@@ -1,16 +1,26 @@
 @use "../abstracts" as *;
 
 .service-card {
-  width: 100%;
-  border: 1px solid $color-border;
-  box-shadow: 0 5px 0 $color-ink;
-  border-radius: $radius-card;
   display: flex;
   justify-content: space-between;
-
+  gap: $space-5;
   padding: $space-7;
-}
-.service-card {
+  border: 1px solid $color-border;
+  border-radius: $radius-card;
+  box-shadow: 0 5px 0 $color-ink;
+
+  &--light {
+    background-color: $color-muted;
+  }
+
+  &--accent {
+    background-color: $color-accent;
+  }
+
+  &--dark {
+    background-color: $color-ink;
+  }
+
   &__left {
     display: flex;
     flex-direction: column;
@@ -20,9 +30,14 @@
   &__link {
     display: inline-flex;
     align-items: center;
-    gap: 15px;
-    font-size: 20px;
+    gap: $space-4;
+    font-size: $font-size-link;
   }
+
+  &--dark &__link {
+    color: $color-paper;
+  }
+
   &__img {
     display: flex;
     align-items: center;
@@ -30,30 +45,36 @@
 }
 
 .service-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
   &__title {
-    border-radius: $radius-title;
     padding: 0 7px;
-    font-size: 30px;
-    width: fit-content;
+    border-radius: $radius-title;
+    font-size: $font-size-h3;
+
+    &--accent {
+      background-color: $color-accent;
+    }
+
+    &--white {
+      background-color: $color-paper;
+    }
   }
 }
-.white {
-  background-color: $color-muted;
-}
-.green {
-  background-color: $color-accent;
-}
-.black {
-  background-color: $color-ink;
-}
 
-.service-card.black .service-card__link {
-  color: $color-paper;
-}
-.cta-banner {
-  &__left {
-    display: flex;
-    flex-direction: column;
-    gap: $space-9;
+@include respond-to($breakpoint-tablet) {
+  .service-card {
+    padding: $space-6;
+
+    &__left {
+      gap: $space-7;
+    }
+
+    &__img img {
+      max-width: 160px;
+      height: auto;
+    }
   }
 }

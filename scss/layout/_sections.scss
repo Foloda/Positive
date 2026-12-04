@@ -33,6 +33,12 @@
     border-radius: $radius-card;
     background-color: $color-muted;
   }
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: $space-9;
+  }
 }
 
 @include respond-to($breakpoint-mobile) {
@@ -43,5 +49,9 @@
 
   .section {
     padding-block: $space-7;
+  }
+
+  .service__grid {
+    grid-template-columns: 1fr;
   }
 }
