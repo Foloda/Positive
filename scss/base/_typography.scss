@@ -1,4 +1,4 @@
-@use '../abstracts' as *;
+@use "../abstracts" as *;
 
 h1,
 h2,
@@ -16,7 +16,14 @@ h1 {
 h2 {
   font-size: clamp(2rem, 3.5vw, 3rem);
 }
-
+h3 {
+  font-size: clamp(1rem, 2.5vw, 2rem);
+}
 p {
   line-height: 1.5;
+}
+.content-description {
+  font-family: $font-body;
+  font-size: $font-size-p;
+  letter-spacing: 0%;
 }

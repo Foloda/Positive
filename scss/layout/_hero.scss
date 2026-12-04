@@ -19,11 +19,9 @@
   &__title {
     max-width: 12ch;
   }
-
-  &__description {
-    max-width: 48ch;
+  &__text {
+    font-size: 20px;
   }
-
   &__media img {
     width: 100%;
     height: auto;

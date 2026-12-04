@@ -15,7 +15,7 @@
     background: $color-accent;
   }
 
-  &__description {
+  &__text {
     max-width: 55ch;
   }
 }
@@ -26,18 +26,49 @@
     gap: 40px;
   }
 }
+
 .cta-banner {
+  margin-block: 60px;
+
   &__inner {
     display: grid;
     grid-template-columns: 1fr 1fr;
     border-radius: $radius-card;
     background-color: $color-muted;
+    position: relative;
   }
 
   &__left {
     display: flex;
     flex-direction: column;
-    gap: $space-9;
+    justify-content: center;
+    gap: $space-6;
+    padding: 60px 0 60px 60px;
+  }
+  // &__img {
+  //   position: relative;
+  //   img {
+  //     width: auto;
+  //     height: 394px;
+  //     position: absolute;
+  //     top: 50%;
+  //     right: 60px;
+  //     transform: translateY(-50%);
+  //     max-width: none;
+  //   }
+  // }
+  &__img {
+    position: relative; // keep only this
+
+    img {
+      position: absolute;
+      top: 50%;
+      right: 60px;
+      transform: translateY(-50%);
+      height: 394px;
+      width: auto;
+      max-width: none; // your reset sets max-width: 100%, which can shrink it
+    }
   }
 }
 
